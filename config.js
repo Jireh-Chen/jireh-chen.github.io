@@ -180,6 +180,7 @@ const USER_CONFIG = {
         { venue: "ICLR" },
         { venue: "JMLR", note: "MLOSS" },
         { venue: "WWW" },
+        { venue: "DASFAA" },
       ]
     }
   ],
